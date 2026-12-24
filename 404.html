@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Justin D'Costa</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/Portfolio/favicon.svg" type="image/svg+xml" />
+    <script>
+      // GitHub shows this page for every address it does not know. Old links such as
+      // /work/doco/ go to the same page of the portfolio, and so does /portfolio/ with a
+      // small p. An address that already has the right folder stays here, or the page would
+      // forward to itself for ever.
+      if (!location.pathname.startsWith('/Portfolio/')) {
+        const page = location.pathname.replace(/^\/portfolio(?=\/|$)/i, '') || '/';
+        location.replace('/Portfolio' + page + location.search + location.hash);
+      }
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=/Portfolio/" /></noscript>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font: 1.125rem/1.5 system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <p>My portfolio is at <a href="/Portfolio/">justindcosta.github.io/Portfolio</a>.</p>
+  </body>
+</html>
